@@ -1,0 +1,208 @@
+﻿2026-07-29T21:03:22.1913287Z Current runner version: '2.336.0'
+2026-07-29T21:03:22.1940386Z ##[group]Runner Image Provisioner
+2026-07-29T21:03:22.1941285Z Hosted Compute Agent
+2026-07-29T21:03:22.1941936Z Version: 20260707.563
+2026-07-29T21:03:22.1942595Z Commit: 02667638d2b423fbc733a8e32a88b44996a3ba6e
+2026-07-29T21:03:22.1943359Z Build Date: 2026-07-07T19:33:50Z
+2026-07-29T21:03:22.1944382Z Worker ID: {e0902c45-cbd9-4cc2-946e-de633ba443b8}
+2026-07-29T21:03:22.1945123Z Azure Region: westus
+2026-07-29T21:03:22.1945677Z ##[endgroup]
+2026-07-29T21:03:22.1947296Z ##[group]Operating System
+2026-07-29T21:03:22.1947955Z Ubuntu
+2026-07-29T21:03:22.1948571Z 24.04.4
+2026-07-29T21:03:22.1949093Z LTS
+2026-07-29T21:03:22.1949606Z ##[endgroup]
+2026-07-29T21:03:22.1950208Z ##[group]Runner Image
+2026-07-29T21:03:22.1950820Z Image: ubuntu-24.04
+2026-07-29T21:03:22.1951393Z Version: 20260726.254.1
+2026-07-29T21:03:22.1952743Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260726.254/images/ubuntu/Ubuntu2404-Readme.md
+2026-07-29T21:03:22.1954523Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260726.254
+2026-07-29T21:03:22.1955527Z ##[endgroup]
+2026-07-29T21:03:22.1956805Z ##[group]GITHUB_TOKEN Permissions
+2026-07-29T21:03:22.1959006Z Contents: read
+2026-07-29T21:03:22.1959631Z Metadata: read
+2026-07-29T21:03:22.1960284Z Packages: read
+2026-07-29T21:03:22.1960879Z ##[endgroup]
+2026-07-29T21:03:22.1963389Z Secret source: Actions
+2026-07-29T21:03:22.1964839Z Prepare workflow directory
+2026-07-29T21:03:22.2307190Z Prepare all required actions
+2026-07-29T21:03:22.2357686Z Getting action download info
+2026-07-29T21:03:22.6090022Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-07-29T21:03:22.7726819Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-07-29T21:03:22.8652657Z Download action repository 'actions/setup-java@v4' (SHA:c1e323688fd81a25caa38c78aa6df2d33d3e20d9)
+2026-07-29T21:03:23.4266324Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-07-29T21:03:23.6548552Z Complete job name: build
+2026-07-29T21:03:23.7348496Z Node 20 is being deprecated. This workflow is running with Node 24 by default. If you need to temporarily use Node 20, you can set the ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true environment variable. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2026-07-29T21:03:23.7357758Z ##[group]Run actions/checkout@v4
+2026-07-29T21:03:23.7358610Z with:
+2026-07-29T21:03:23.7359072Z   repository: alavi8940-tech/madar3-android
+2026-07-29T21:03:23.7363133Z   token: ***
+2026-07-29T21:03:23.7363784Z   ssh-strict: true
+2026-07-29T21:03:23.7364229Z   ssh-user: git
+2026-07-29T21:03:23.7364673Z   persist-credentials: true
+2026-07-29T21:03:23.7365163Z   clean: true
+2026-07-29T21:03:23.7365595Z   sparse-checkout-cone-mode: true
+2026-07-29T21:03:23.7366107Z   fetch-depth: 1
+2026-07-29T21:03:23.7366542Z   fetch-tags: false
+2026-07-29T21:03:23.7366994Z   show-progress: true
+2026-07-29T21:03:23.7367438Z   lfs: false
+2026-07-29T21:03:23.7368172Z   submodules: false
+2026-07-29T21:03:23.7368636Z   set-safe-directory: true
+2026-07-29T21:03:23.7369146Z   allow-unsafe-pr-checkout: false
+2026-07-29T21:03:23.7369959Z ##[endgroup]
+2026-07-29T21:03:23.8434696Z Syncing repository: alavi8940-tech/madar3-android
+2026-07-29T21:03:23.8437493Z ##[group]Getting Git version info
+2026-07-29T21:03:23.8438763Z Working directory is '/home/runner/work/madar3-android/madar3-android'
+2026-07-29T21:03:23.8440708Z [command]/usr/bin/git version
+2026-07-29T21:03:23.8517917Z git version 2.54.0
+2026-07-29T21:03:23.8540508Z ##[endgroup]
+2026-07-29T21:03:23.8556685Z Temporarily overriding HOME='/home/runner/work/_temp/342478d5-4bdb-4d95-9d4c-55f5f74727f5' before making global git config changes
+2026-07-29T21:03:23.8559288Z Adding repository directory to the temporary git global config as a safe directory
+2026-07-29T21:03:23.8563013Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/madar3-android/madar3-android
+2026-07-29T21:03:23.8622713Z Deleting the contents of '/home/runner/work/madar3-android/madar3-android'
+2026-07-29T21:03:23.8626006Z ##[group]Initializing the repository
+2026-07-29T21:03:23.8631316Z [command]/usr/bin/git init /home/runner/work/madar3-android/madar3-android
+2026-07-29T21:03:23.8768884Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-07-29T21:03:23.8770612Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-07-29T21:03:23.8772194Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-07-29T21:03:23.8773746Z hint: call:
+2026-07-29T21:03:23.8774405Z hint:
+2026-07-29T21:03:23.8775258Z hint: 	git config --global init.defaultBranch <name>
+2026-07-29T21:03:23.8776253Z hint:
+2026-07-29T21:03:23.8777186Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-07-29T21:03:23.8778870Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-07-29T21:03:23.8780103Z hint:
+2026-07-29T21:03:23.8780777Z hint: 	git branch -m <name>
+2026-07-29T21:03:23.8781532Z hint:
+2026-07-29T21:03:23.8782562Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-07-29T21:03:23.8792368Z Initialized empty Git repository in /home/runner/work/madar3-android/madar3-android/.git/
+2026-07-29T21:03:23.8807624Z [command]/usr/bin/git remote add origin https://github.com/alavi8940-tech/madar3-android
+2026-07-29T21:03:23.8870121Z ##[endgroup]
+2026-07-29T21:03:23.8871277Z ##[group]Disabling automatic garbage collection
+2026-07-29T21:03:23.8875506Z [command]/usr/bin/git config --local gc.auto 0
+2026-07-29T21:03:23.8908962Z ##[endgroup]
+2026-07-29T21:03:23.8909755Z ##[group]Setting up auth
+2026-07-29T21:03:23.8918040Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-07-29T21:03:23.8956532Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-07-29T21:03:23.9441328Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-07-29T21:03:23.9478943Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-07-29T21:03:23.9708113Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-07-29T21:03:23.9746425Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-07-29T21:03:23.9977601Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-07-29T21:03:24.0019231Z ##[endgroup]
+2026-07-29T21:03:24.0029570Z ##[group]Fetching the repository
+2026-07-29T21:03:24.0031613Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8b6a432319880ccda4f4fd4ba3689a4442614471:refs/remotes/origin/main
+2026-07-29T21:03:24.4854699Z From https://github.com/alavi8940-tech/madar3-android
+2026-07-29T21:03:24.4889643Z  * [new ref]         8b6a432319880ccda4f4fd4ba3689a4442614471 -> origin/main
+2026-07-29T21:03:24.4892520Z ##[endgroup]
+2026-07-29T21:03:24.4894232Z ##[group]Determining the checkout info
+2026-07-29T21:03:24.4895416Z ##[endgroup]
+2026-07-29T21:03:24.4899797Z [command]/usr/bin/git sparse-checkout disable
+2026-07-29T21:03:24.4950090Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-07-29T21:03:24.4981693Z ##[group]Checking out the ref
+2026-07-29T21:03:24.4986193Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-07-29T21:03:24.5097251Z Switched to a new branch 'main'
+2026-07-29T21:03:24.5098793Z branch 'main' set up to track 'origin/main'.
+2026-07-29T21:03:24.5106567Z ##[endgroup]
+2026-07-29T21:03:24.5157471Z [command]/usr/bin/git log -1 --format=%H
+2026-07-29T21:03:24.5190136Z 8b6a432319880ccda4f4fd4ba3689a4442614471
+2026-07-29T21:03:24.5552905Z Node 20 is being deprecated. This workflow is running with Node 24 by default. If you need to temporarily use Node 20, you can set the ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true environment variable. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2026-07-29T21:03:24.5555860Z ##[group]Run actions/setup-node@v4
+2026-07-29T21:03:24.5556377Z with:
+2026-07-29T21:03:24.5556765Z   node-version: 20
+2026-07-29T21:03:24.5557198Z   always-auth: false
+2026-07-29T21:03:24.5557631Z   check-latest: false
+2026-07-29T21:03:24.5561362Z   token: ***
+2026-07-29T21:03:24.5561776Z ##[endgroup]
+2026-07-29T21:03:24.7045083Z Attempting to download 20...
+2026-07-29T21:03:24.7150548Z (node:2192) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-07-29T21:03:24.7152521Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-07-29T21:03:25.4379966Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+2026-07-29T21:03:25.8844807Z Extracting ...
+2026-07-29T21:03:25.8961935Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/4748a652-7650-4e14-bd4d-02282437eccb -f /home/runner/work/_temp/995a632d-1a90-48ec-834f-07d9b935c9a2
+2026-07-29T21:03:26.9300488Z Adding to the cache ...
+2026-07-29T21:03:28.6599442Z ##[group]Environment details
+2026-07-29T21:03:28.8952459Z node: v20.20.2
+2026-07-29T21:03:28.8953108Z npm: 10.8.2
+2026-07-29T21:03:28.8954442Z yarn: 1.22.22
+2026-07-29T21:03:28.8955310Z ##[endgroup]
+2026-07-29T21:03:28.9197433Z Node 20 is being deprecated. This workflow is running with Node 24 by default. If you need to temporarily use Node 20, you can set the ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true environment variable. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2026-07-29T21:03:28.9198798Z ##[group]Run actions/setup-java@v4
+2026-07-29T21:03:28.9199051Z with:
+2026-07-29T21:03:28.9199246Z   distribution: temurin
+2026-07-29T21:03:28.9199466Z   java-version: 17
+2026-07-29T21:03:28.9199669Z   java-package: jdk
+2026-07-29T21:03:28.9199888Z   check-latest: false
+2026-07-29T21:03:28.9200109Z   server-id: github
+2026-07-29T21:03:28.9200322Z   server-username: GITHUB_ACTOR
+2026-07-29T21:03:28.9200581Z   server-password: GITHUB_TOKEN
+2026-07-29T21:03:28.9200828Z   overwrite-settings: true
+2026-07-29T21:03:28.9201065Z   job-status: success
+2026-07-29T21:03:28.9203756Z   token: ***
+2026-07-29T21:03:28.9203972Z ##[endgroup]
+2026-07-29T21:03:29.0839221Z ##[group]Installed distributions
+2026-07-29T21:03:29.1284737Z Resolved Java 17.0.20+8 from tool-cache
+2026-07-29T21:03:29.1285552Z Setting Java 17.0.20+8 as the default
+2026-07-29T21:03:29.1287483Z (node:2229) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-07-29T21:03:29.1288754Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-07-29T21:03:29.1290687Z Creating toolchains.xml for JDK version 17 from temurin
+2026-07-29T21:03:29.1370198Z Writing to /home/runner/.m2/toolchains.xml
+2026-07-29T21:03:29.1370796Z 
+2026-07-29T21:03:29.1371068Z Java configuration:
+2026-07-29T21:03:29.1371643Z   Distribution: temurin
+2026-07-29T21:03:29.1372177Z   Version: 17.0.20+8
+2026-07-29T21:03:29.1373097Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.20-8/x64
+2026-07-29T21:03:29.1373748Z 
+2026-07-29T21:03:29.1374200Z ##[endgroup]
+2026-07-29T21:03:29.1378274Z Creating settings.xml with server-id: github
+2026-07-29T21:03:29.1391776Z Writing to /home/runner/.m2/settings.xml
+2026-07-29T21:03:29.1545345Z ##[group]Run npm install
+2026-07-29T21:03:29.1545886Z [36;1mnpm install[0m
+2026-07-29T21:03:29.1611128Z shell: /usr/bin/bash -e {0}
+2026-07-29T21:03:29.1611596Z env:
+2026-07-29T21:03:29.1612239Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.20-8/x64
+2026-07-29T21:03:29.1613002Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.20-8/x64
+2026-07-29T21:03:29.1614014Z ##[endgroup]
+2026-07-29T21:03:31.3252787Z npm warn EBADENGINE Unsupported engine {
+2026-07-29T21:03:31.3253995Z npm warn EBADENGINE   package: '@capacitor/cli@8.4.2',
+2026-07-29T21:03:31.3255030Z npm warn EBADENGINE   required: { node: '>=22.0.0' },
+2026-07-29T21:03:31.3256283Z npm warn EBADENGINE   current: { node: 'v20.20.2', npm: '10.8.2' }
+2026-07-29T21:03:31.3257339Z npm warn EBADENGINE }
+2026-07-29T21:03:32.3506741Z 
+2026-07-29T21:03:32.3508098Z added 92 packages, and audited 93 packages in 3s
+2026-07-29T21:03:32.3514664Z 
+2026-07-29T21:03:32.3515419Z 11 packages are looking for funding
+2026-07-29T21:03:32.3516042Z   run `npm fund` for details
+2026-07-29T21:03:32.3516370Z 
+2026-07-29T21:03:32.3516598Z found 0 vulnerabilities
+2026-07-29T21:03:32.3738786Z ##[group]Run npx cap sync android
+2026-07-29T21:03:32.3739147Z [36;1mnpx cap sync android[0m
+2026-07-29T21:03:32.3784534Z shell: /usr/bin/bash -e {0}
+2026-07-29T21:03:32.3784813Z env:
+2026-07-29T21:03:32.3785151Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.20-8/x64
+2026-07-29T21:03:32.3785717Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.20-8/x64
+2026-07-29T21:03:32.3786150Z ##[endgroup]
+2026-07-29T21:03:32.7150016Z [31m[fatal][39m The Capacitor CLI requires NodeJS >=22.0.0
+2026-07-29T21:03:32.7150874Z         Please install the latest LTS version.
+2026-07-29T21:03:32.7257795Z ##[error]Process completed with exit code 1.
+2026-07-29T21:03:32.7404711Z Node 20 is being deprecated. This workflow is running with Node 24 by default. If you need to temporarily use Node 20, you can set the ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true environment variable. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2026-07-29T21:03:32.7405966Z Post job cleanup.
+2026-07-29T21:03:32.8735861Z (node:2273) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-07-29T21:03:32.8737151Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-07-29T21:03:32.8980303Z Node 20 is being deprecated. This workflow is running with Node 24 by default. If you need to temporarily use Node 20, you can set the ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true environment variable. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+2026-07-29T21:03:32.8981535Z Post job cleanup.
+2026-07-29T21:03:33.0009377Z [command]/usr/bin/git version
+2026-07-29T21:03:33.0085024Z git version 2.54.0
+2026-07-29T21:03:33.0139276Z Temporarily overriding HOME='/home/runner/work/_temp/adb2aa12-7b0b-46b9-8d3f-de6535576073' before making global git config changes
+2026-07-29T21:03:33.0140938Z Adding repository directory to the temporary git global config as a safe directory
+2026-07-29T21:03:33.0142440Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/madar3-android/madar3-android
+2026-07-29T21:03:33.0186279Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-07-29T21:03:33.0230478Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-07-29T21:03:33.0543308Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-07-29T21:03:33.0594699Z http.https://github.com/.extraheader
+2026-07-29T21:03:33.0602722Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-07-29T21:03:33.0651290Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-07-29T21:03:33.1064673Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-07-29T21:03:33.1116842Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-07-29T21:03:33.1578445Z Cleaning up orphan processes
+2026-07-29T21:03:33.1879180Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
