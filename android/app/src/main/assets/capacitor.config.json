@@ -1,0 +1,13 @@
+{
+	"appId": "com.madar3.orbitpong",
+	"appName": "مدار ۳",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}

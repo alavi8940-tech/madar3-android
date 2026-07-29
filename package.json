@@ -1,0 +1,14 @@
+{
+  "name": "madar3-android",
+  "version": "1.0.0",
+  "description": "مدار ۳ — پینگ‌پنگ مداری جهانی (Orbit Pong 3)",
+  "scripts": {
+    "build": "npx cap sync android"
+  },
+  "keywords": ["game", "pong", "android", "capacitor"],
+  "dependencies": {
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/cli": "^8.4.2",
+    "@capacitor/core": "^8.4.2"
+  }
+}

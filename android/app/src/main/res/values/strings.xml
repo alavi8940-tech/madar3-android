@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مدار ۳</string>
+    <string name="title_activity_main">مدار ۳</string>
+    <string name="package_name">com.madar3.orbitpong</string>
+    <string name="custom_url_scheme">com.madar3.orbitpong</string>
+</resources>

@@ -1,0 +1,8 @@
+node_modules/
+.gradle/
+build/
+*.apk
+*.aab
+local.properties
+.DS_Store
+*.log
